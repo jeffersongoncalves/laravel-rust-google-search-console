@@ -1,0 +1,16 @@
+[package]
+name = "laravel-rust-google-search-console"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Google Search Console API client for Laravel for Rust: search analytics by query, page and country, URL inspection and sitemaps"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-google-search-console"
+keywords = ["laravel", "google-search-console", "seo", "sitemaps", "api-client"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false }
+serde_json = "1"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
