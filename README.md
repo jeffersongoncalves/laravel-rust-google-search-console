@@ -2,6 +2,10 @@
 
 # Laravel Rust Google Search Console
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-google-search-console?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-google-search-console/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-google-search-console/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-google-search-console/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-google-search-console?style=flat-square)](LICENSE.md)
+
 [Google Search Console API](https://developers.google.com/webmaster-tools) client for [Laravel for Rust](https://laravel.com/rust): search analytics by query, page and country, URL inspection, and listing, submitting and deleting sitemaps.
 
 Rust port of [jeffersongoncalves/laravel-google-search-console](https://github.com/jeffersongoncalves/laravel-google-search-console). The PHP package logs and returns `[]`, `null` or `false` on failure; here a failed call is an `Err` carrying Google's status and message.
