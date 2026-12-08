@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-google-search-console](https://github.c
 
 ```toml
 [dependencies]
-laravel-rust-google-search-console = { git = "https://github.com/jeffersongoncalves/laravel-rust-google-search-console" }
+laravel-rust-google-search-console = "0.1"
 ```
 
 ```rust
