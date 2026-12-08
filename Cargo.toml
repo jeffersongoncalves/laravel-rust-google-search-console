@@ -6,7 +6,7 @@ rust-version = "1.99"
 description = "Google Search Console API client for Laravel for Rust: search analytics by query, page and country, URL inspection and sitemaps"
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-google-search-console"
-keywords = ["laravel", "google-search-console", "seo", "sitemaps", "api-client"]
+keywords = ["laravel", "search-console", "seo", "sitemaps", "api-client"]
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
